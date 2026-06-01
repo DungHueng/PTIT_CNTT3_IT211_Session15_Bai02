@@ -1,0 +1,5 @@
+- Ứng dụng web truyền thống (session‑based) cần CSRF vì trình duyệt tự động gửi cookie;
+    REST API stateless (token‑based) thường dùng token trong header nên không bị CSRF theo cùng cách.
+
+- Không tắt CSRF toàn cục vì sẽ làm mất lớp bảo vệ cho phần web dùng cookie
+    và mở cửa cho tấn công thao tác trái phép.
